@@ -51,7 +51,7 @@ if __name__ == "__main__":
         le = load("models/label_encoder.joblib")
         
         animal, confidence = animal_sound.recognize(in_audio_filename, le)
-        print(f"The recognized animal from ({in_audio_filename}) is : {animal} ({confidence}%)")
+        print(f"L'animal reconnu de ({in_audio_filename}) is : {animal} ({confidence}%)")
 
     else:
-        print("Error ! wrong or no argument provided !")
+        print("Erreur ! Argument incorrect ou non fourni !")
