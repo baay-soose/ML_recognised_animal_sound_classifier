@@ -5,7 +5,7 @@ Système de reconnaissance automatique de sons d'animaux utilisant l'apprentissa
 ## Structure du Projet
 
 ```
-pkgs/
+python/
 ├── run.py
 ├── AnimalSound.py
 ├── README.md

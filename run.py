@@ -1,5 +1,3 @@
-# -*- coding: UTF-8 -*-
-
 import os, sys
 import numpy as np
 import pandas as pd
@@ -28,7 +26,7 @@ if __name__ == "__main__":
         feature_vectors = []
         labels = []
         
-        print(f"Extraction des features...")
+        print("Extraction des features...")
         for idx, row in df.iterrows():
             file_path = os.path.join(audio_path, row['name'])
             
