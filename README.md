@@ -74,10 +74,6 @@ Le système peut identifier 13 types d'animaux :
 - Monkey (Singe)
 - Sheep (Mouton)
 
-## Performances
-
-Accuracy moyenne : **68.00%** (validation croisée 10-fold)
-
 ## Arguments de la Ligne de Commande
 
 | Argument | Description | Paramètres |
